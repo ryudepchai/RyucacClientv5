@@ -1,0 +1,1 @@
+# RyucacClient 0.5.0\n- Added 30 read-only HUD diagnostics.\n- Kept existing ClickGUI, module registry, and config behavior.\n- Updated Fabric metadata and source documentation.\n- Not a compiled/installable Minecraft mod; full project build still required.\n
